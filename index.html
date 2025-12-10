@@ -588,29 +588,42 @@
     filter: blur(0);
     transform: translateY(0);
   }
-
-        @media screen and (max-width: 768px) {
-            #footer-contact-flex {
-                flex-direction: column;
-                margin-top: 20px;
-                gap: 30px;
-            }
-
-            .grid {
-                flex-direction: column;
-                justify-content: center;
-                align-items: center;
-                gap: 40px !important;
-            }
+  #logo-img {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 18%;
+}  
+    @media screen and (max-width: 768px) {
+        #footer-contact-flex {
+            flex-direction: column;
+            margin-top: 20px;
+            gap: 30px;
         }
-    </style>
+
+        .grid {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 40px !important;
+        }
+        .card {
+            max-width: 320px;
+        }
+    
+        #logo-img {
+            width: 45%;
+            margin-top: 0.4rem;
+        }
+    }
+</style>
 
 </head>
 
 <body class="bg-white light" style="background-color: #F1F3E0;">
 <!-- Developed by Balakumar Jayababu -->
 <div style="display: flex; justify-content: center; padding-top: 30px;">
-    <img src="./static/th_logo.png" style="width: 20%">
+    <img id="logo-img" src="./static/th_logo.png">
 </div>
 <div class="min-h-screen flex items-center justify-center" style="min-height: 90vh;">
     <div class="text-center px-2">
@@ -1058,16 +1071,25 @@
             Reach Out</h1>
         <div id="footer-contact-flex" style="display: flex; justify-content: space-between">
             <div>
-                <p class="font-bold">Data & AI Team</p>
                 <ul>
                     <li style="margin-top: 10px;">
                         <div style="color: black; background-color: #F1F3E0; padding: 10px; border-radius: 10px; width: 100%">
-                            <p>🙋🏻‍♂️ <b>Jayababu</b>: jaya.babu@thehindu.co.in</p>
+                            <p>🙋🏻‍♂️ <b>Jayababu B</b>: <a href="mailto:jaya.babu@thehindu.co.in" target="_blank">jaya.babu@thehindu.co.in</a></p>
                         </div>
                     </li>
                     <li style="margin-top: 10px;">
                         <div style="color: black; background-color: #F1F3E0; padding: 10px; border-radius: 10px; width: 100%">
-                            <p>🙋🏻‍♀️️ <b>Disha</b>: disha.bahety@thehindu.co.in</p>
+                            <p>🙋🏻‍♀️️ <b>Disha Bahety</b>: <a href="mailto:disha.bahety@thehindu.co.in" target="_blank">disha.bahety@thehindu.co.in</a></p>
+                        </div>
+                    </li>
+                    <li style="margin-top: 10px;">
+                        <div style="color: black; background-color: #F1F3E0; padding: 10px; border-radius: 10px; width: 100%">
+                            <p>🙋🏻‍♂️ <b>Sankar R</b>: <a href="mailto:sankar.r@thehindu.co.in" target="_blank">sankar.r@thehindu.co.in</a></p>
+                        </div>
+                    </li>
+                    <li style="margin-top: 10px;">
+                        <div style="color: black; background-color: #F1F3E0; padding: 10px; border-radius: 10px; width: 100%">
+                            <p>🙋🏻‍♂️ <b>Vinu Kirthey</b>: <a href="mailto:vinu.kirthey@thehindu.co.in" target="_blank">vinu.kirthey@thehindu.co.in</a></p>
                         </div>
                     </li>
                 </ul>
@@ -1078,15 +1100,7 @@
                 <ul>
                     <li style="margin-top: 10px;">
                         <div style="color: black; background-color: #F1F3E0; padding: 10px; border-radius: 10px; width: 100%">
-                            <p>🙋🏻‍♂️ <b>Nagaraj</b>: nagaraj.n@thehindu.co.in</p>
-                        </div>
-                    </li>
-                </ul>
-                <p class="font-bold" style="margin-top: 8px;">Data Manger</p>
-                <ul>
-                    <li>
-                        <div style="margin-top: 10px; color: black; background-color: #F1F3E0; padding: 10px; border-radius: 10px; width: 100%">
-                            <p>🙋🏻‍♂️ <b>Vinu Kirthey</b>: vinu.kirthey@thehindu.co.in</p>
+                            <p>🙋🏻‍♂️ <b>Nagaraj</b>: <a href="mailto:nagaraj.n@thehindu.co.in" target="_blank">nagaraj.n@thehindu.co.in</a></p>
                         </div>
                     </li>
                 </ul>
@@ -1200,5 +1214,6 @@
 
 </body>
 </html>
+
 
 
